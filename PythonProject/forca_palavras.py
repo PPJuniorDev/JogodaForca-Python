@@ -1,0 +1,11 @@
+lista_palavras = ['Abacaxi', 'Amizade', 'Aurora', 'Bola', 'Brisa', 'Cachorro', 'Café', 'Caderno', 'Caneta',
+ 'Casaco', 'Casa', 'Céu', 'Chave', 'Chocolate', 'Cidade', 'Criança', 'Dança', 'Dedo', 'Doce',
+ 'Escola', 'Esporte', 'Estrela', 'Fada', 'Fogo', 'Flor', 'Fruta', 'Garrafa', 'Gato', 'Gelo',
+ 'Grama', 'Guarda-chuva', 'História', 'Homem', 'Hora', 'Igreja', 'Janela', 'Jardim', 'Jogo',
+ 'Lápis', 'Livro', 'Lua', 'Macaco', 'Maçã', 'Mala', 'Mar', 'Mesa', 'Moda', 'Montanha', 'Música',
+ 'Noite', 'Orelha', 'Pássaro', 'Pão', 'Papel', 'Parque', 'Pedra', 'Peixe', 'Pintura', 'Porta',
+ 'Praia', 'Quadrado', 'Queijo', 'Quente', 'Rato', 'Relógio', 'Rio', 'Rua', 'Sabor', 'Sapato',
+ 'Sol', 'Sonho', 'Sorvete', 'Tabuleiro', 'Tarde', 'Tesoura', 'Tigre', 'Tomate', 'Torneira',
+ 'Trem', 'Triângulo', 'Tronco', 'Urso', 'Universidade', 'Vaca', 'Vela', 'Verdade', 'Verde',
+ 'Viagem', 'Violão', 'Vinho', 'Vento', 'Vidro', 'Vida', 'Violeta', 'Xadrez', 'Xarope', 'Zebra',
+ 'Zangado', 'Zarpar', 'Zumbido']
